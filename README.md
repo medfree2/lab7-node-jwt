@@ -166,7 +166,7 @@ Importer `postman/Lab7.postman_collection.json` et exécuter ses 12 requêtes da
 
 ## Captures après exécution
 
-Huit captures natives prises après exécution des tests et démarrage réel de l’API sur MySQL 8.4. Les codes HTTP sont vérifiés avant chaque prise de vue. Environnement Linux dans GitHub Actions ; ces images ne proviennent pas du poste Windows.
+Huit captures natives prises après exécution des tests et démarrage réel de l’API sur MySQL 8.4. Les codes HTTP sont vérifiés avant chaque prise de vue. Environnement Linux dans GitHub Actions.
 
 [Exécution validée](https://github.com/medfree2/lab7-node-jwt/actions/runs/47237097170) · commit `3337f91425f3cfe49ba8fe1395ea555bde3e3229` · [réponses HTTP](docs/preuves-captures/reponses-http.json) · [tests unitaires](docs/preuves-captures/unitaires.xml) · [tests d’intégration MySQL](docs/preuves-captures/integration.xml).
 
