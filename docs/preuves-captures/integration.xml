@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testsuite name="LAB 7 — intégration HTTP sur MySQL réel" time="0.692962" disabled="0" errors="0" tests="14" failures="0" skipped="0" hostname="runnervm5g69j">
+		<testcase name="Sans token : profil et produits retournent 401" time="0.047168" classname="test"/>
+		<testcase name="Inscription 201, rôle USER, hash bcrypt en base" time="0.099493" classname="test"/>
+		<testcase name="Doublon 409 et élévation de privilèges refusée 400" time="0.076224" classname="test"/>
+		<testcase name="Mot de passe invalide : 401 et journal sans secret" time="0.068530" classname="test"/>
+		<testcase name="Connexion 200 : JWT signé contenant id et rôle, sans mot de passe" time="0.071013" classname="test"/>
+		<testcase name="Profil sûr et lecture des produits autorisée au USER" time="0.009973" classname="test"/>
+		<testcase name="USER : POST/PUT/DELETE produits et catégories refusés 403" time="0.013908" classname="test"/>
+		<testcase name="Token modifié, expiré et mauvais algorithme refusés 403" time="0.008263" classname="test"/>
+		<testcase name="ADMIN créé par SQL : création 201, modification 200, suppression 204" time="0.154884" classname="test"/>
+		<testcase name="Changement de rôle SQL pris en compte malgré un ancien token ADMIN" time="0.005714" classname="test"/>
+		<testcase name="Refresh : nouveau JWT distinct, identité conservée" time="0.005834" classname="test"/>
+		<testcase name="Validation email et longueur bcrypt, absence de fuite des mots de passe" time="0.008222" classname="test"/>
+		<testcase name="Suppression de compte 204 puis anciens tokens refusés 401" time="0.005119" classname="test"/>
+		<testcase name="Limitation des tentatives : 429 après le seuil configuré" time="0.007028" classname="test"/>
+	</testsuite>
+	<!-- tests 15 -->
+	<!-- suites 0 -->
+	<!-- pass 15 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 900.097514 -->
+</testsuites>

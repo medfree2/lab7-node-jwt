@@ -1,0 +1,39 @@
+{
+  "execution": "https://github.com/medfree2/lab7-node-jwt/actions/runs/47237097170",
+  "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+  "environnement": "Node.js 22, MySQL 8.4 et Chromium sous Linux dans GitHub Actions",
+  "captures": [
+    {
+      "fichier": "lab7-01.jpg",
+      "sha256": "25188925a9d18334adcb124c50d81b2ddf1a3cd290e59cd4c9d435fa30e215a7"
+    },
+    {
+      "fichier": "lab7-02.jpg",
+      "sha256": "8beb740a39f40e88376cf784d6689bf871552108132c25d773f02d7f5710b0e1"
+    },
+    {
+      "fichier": "lab7-03.jpg",
+      "sha256": "8273b8f41f556e31e1212314fed606a27a086fcf3342fbc40701c0ced069879a"
+    },
+    {
+      "fichier": "lab7-04.jpg",
+      "sha256": "a0187dc80c03cb4301c31b1a9283101fe8396186a9c1a1a56659559376e5f7d6"
+    },
+    {
+      "fichier": "lab7-05.jpg",
+      "sha256": "acefb1c39cb28c366229415a90614303744d66880cc00bdc5fc5d1a0c36ceaf5"
+    },
+    {
+      "fichier": "lab7-06.jpg",
+      "sha256": "335022a44507f052ada4a823a2695812d4bd90e208391b87f208f9bb46b25913"
+    },
+    {
+      "fichier": "lab7-07.jpg",
+      "sha256": "7b1c328409eb7dd4ccd1f37b2ebca5dab7e51a9523c729d04b5f26be62a8be1a"
+    },
+    {
+      "fichier": "lab7-08.jpg",
+      "sha256": "1a8a672a3d0c56fa16d0f5167613abc2e524753f917c872f7d43f537009a7e4b"
+    }
+  ]
+}

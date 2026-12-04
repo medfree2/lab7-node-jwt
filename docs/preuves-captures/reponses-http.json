@@ -1,0 +1,118 @@
+[
+  {
+    "file": "lab7-01.jpg",
+    "title": "Profil sans token refusé",
+    "method": "GET",
+    "endpoint": "/api/auth/me",
+    "status": 401,
+    "response": {
+      "error": "Token Bearer manquant ou mal formé"
+    },
+    "captured_at": "2026-12-04T00:34:30.858Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-02.jpg",
+    "title": "Inscription avec rôle USER",
+    "method": "POST",
+    "endpoint": "/api/auth/register",
+    "status": 201,
+    "response": {
+      "message": "Compte créé",
+      "id": 4,
+      "role": "USER"
+    },
+    "captured_at": "2026-12-04T00:34:31.158Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-03.jpg",
+    "title": "Connexion et JWT masqué",
+    "method": "POST",
+    "endpoint": "/api/auth/login",
+    "status": 200,
+    "response": {
+      "role": "USER",
+      "token_received": true
+    },
+    "captured_at": "2026-12-04T00:34:31.440Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-04.jpg",
+    "title": "Profil USER authentifié",
+    "method": "GET",
+    "endpoint": "/api/auth/me",
+    "status": 200,
+    "response": {
+      "id": 4,
+      "username": "capture7",
+      "email": "capture7@example.test",
+      "role": "USER",
+      "created_at": "2026-12-04T00:34:30.000Z"
+    },
+    "captured_at": "2026-12-04T00:34:31.674Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-05.jpg",
+    "title": "Création refusée au rôle USER",
+    "method": "POST",
+    "endpoint": "/api/products",
+    "status": 403,
+    "response": {
+      "error": "Permissions insuffisantes"
+    },
+    "captured_at": "2026-12-04T00:34:31.907Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-06.jpg",
+    "title": "Renouvellement du JWT",
+    "method": "POST",
+    "endpoint": "/api/auth/refresh",
+    "status": 200,
+    "response": {
+      "role": "USER",
+      "token_received": true
+    },
+    "captured_at": "2026-12-04T00:34:32.140Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-07.jpg",
+    "title": "Connexion après promotion ADMIN de démonstration",
+    "method": "POST",
+    "endpoint": "/api/auth/login",
+    "status": 200,
+    "response": {
+      "role": "ADMIN",
+      "token_received": true
+    },
+    "captured_at": "2026-12-04T00:34:32.423Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  },
+  {
+    "file": "lab7-08.jpg",
+    "title": "Création autorisée au rôle ADMIN",
+    "method": "POST",
+    "endpoint": "/api/products",
+    "status": 201,
+    "response": {
+      "id": 5,
+      "name": "Casque démonstration LAB 7",
+      "price": "59.99",
+      "category_id": null
+    },
+    "captured_at": "2026-12-04T00:34:32.660Z",
+    "commit": "3337f91425f3cfe49ba8fe1395ea555bde3e3229",
+    "environment": "Node.js, Express et MySQL 8.4 sur GitHub Actions, navigateur Chromium"
+  }
+]

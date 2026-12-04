@@ -1,6 +1,6 @@
 # LAB 7 — Authentification et autorisation avec JWT
 
-**Mohammed Noureddine** — Node.js, Express, MySQL, bcrypt et rôles USER/ADMIN.
+Node.js, Express, MySQL, bcrypt et rôles USER/ADMIN.
 
 Ce projet prolonge le LAB 6 : les produits et catégories sont conservés en MySQL. L’accès est désormais contrôlé par un JWT et deux middlewares : `authenticate` identifie l’utilisateur, `authorize` vérifie ses droits.
 
@@ -164,41 +164,47 @@ Les tests unitaires ne nécessitent pas MySQL. Les tests d’intégration exigen
 
 Importer `postman/Lab7.postman_collection.json` et exécuter ses 12 requêtes dans l’ordre. Le compte a un nom unique généré automatiquement ; le token est mémorisé, puis le compte est supprimé. Le scénario ADMIN se teste séparément avec la promotion SQL expliquée ci-dessus.
 
-## Captures réelles
+## Captures après exécution
 
-Les images ci-dessous sont de vraies captures de l’application exécutée sur MySQL. L’interface de démonstration a été créée pour ce projet ; les résultats affichés viennent de l’API réelle. Le JWT est masqué volontairement à l’affichage. Les captures ont été prises dans un environnement Linux distant, **pas sous Windows**. Les instructions d’installation sont adaptées à Windows.
+Huit captures natives prises après exécution des tests et démarrage réel de l’API sur MySQL 8.4. Les codes HTTP sont vérifiés avant chaque prise de vue. Environnement Linux dans GitHub Actions ; ces images ne proviennent pas du poste Windows.
 
-### 1. Profil sans token : 401
+[Exécution validée](https://github.com/medfree2/lab7-node-jwt/actions/runs/47237097170) · commit `3337f91425f3cfe49ba8fe1395ea555bde3e3229` · [réponses HTTP](docs/preuves-captures/reponses-http.json) · [tests unitaires](docs/preuves-captures/unitaires.xml) · [tests d’intégration MySQL](docs/preuves-captures/integration.xml).
 
-![Profil sans token : 401](captures/lab7-01.jpg)
+Les écrans proviennent de l’interface `/demo` existante. Le JWT reste masqué par cette interface. Le compte est jetable et sa promotion ADMIN est limitée à la base MySQL de démonstration de cette exécution. Aucun token ni mot de passe n’est publié dans les preuves.
 
-### 2. Inscription USER : 201
+### Profil sans token refusé — HTTP 401
 
-![Inscription USER : 201](captures/lab7-02.jpg)
+![Profil sans token refusé](docs/captures/lab7-01.jpg)
 
-### 3. Connexion et JWT : 200
+### Inscription avec rôle USER — HTTP 201
 
-![Connexion et JWT : 200](captures/lab7-03.jpg)
+![Inscription avec rôle USER](docs/captures/lab7-02.jpg)
 
-### 4. Profil authentifié : 200
+### Connexion et JWT masqué — HTTP 200
 
-![Profil authentifié : 200](captures/lab7-04.jpg)
+![Connexion et JWT masqué](docs/captures/lab7-03.jpg)
 
-### 5. Écriture USER refusée : 403
+### Profil USER authentifié — HTTP 200
 
-![Écriture USER refusée : 403](captures/lab7-05.jpg)
+![Profil USER authentifié](docs/captures/lab7-04.jpg)
 
-### 6. Renouvellement JWT : 200
+### Création refusée au rôle USER — HTTP 403
 
-![Renouvellement JWT : 200](captures/lab7-06.jpg)
+![Création refusée au rôle USER](docs/captures/lab7-05.jpg)
 
-### 7. Création ADMIN : 201
+### Renouvellement du JWT — HTTP 200
 
-![Création ADMIN : 201](captures/lab7-07.jpg)
+![Renouvellement du JWT](docs/captures/lab7-06.jpg)
 
-### 8. Tests MySQL réussis
+### Connexion après promotion ADMIN de démonstration — HTTP 200
 
-![Tests MySQL réussis](captures/lab7-08.jpg)
+![Connexion après promotion ADMIN de démonstration](docs/captures/lab7-07.jpg)
+
+### Création autorisée au rôle ADMIN — HTTP 201
+
+![Création autorisée au rôle ADMIN](docs/captures/lab7-08.jpg)
+
+Le workflow commenté `.github/workflows/captures.yml` permet de reproduire la vérification. Les [empreintes des images](docs/preuves-captures/execution.json) identifient les fichiers publiés.
 
 ## Références
 

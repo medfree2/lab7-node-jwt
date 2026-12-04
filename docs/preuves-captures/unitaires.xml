@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="Tri et pagination non autorisés rejetés avant SQL" time="0.001043" classname="test"/>
+	<testcase name="Filtres paramétrés et borne zéro conservée" time="0.000807" classname="test"/>
+	<testcase name="Configuration sans secret ou secret court refusée" time="0.001214" classname="test"/>
+	<testcase name="Bcrypt : sels distincts et vérification du mot de passe" time="0.244320" classname="test"/>
+	<!-- tests 4 -->
+	<!-- suites 0 -->
+	<!-- pass 4 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 309.590571 -->
+</testsuites>
